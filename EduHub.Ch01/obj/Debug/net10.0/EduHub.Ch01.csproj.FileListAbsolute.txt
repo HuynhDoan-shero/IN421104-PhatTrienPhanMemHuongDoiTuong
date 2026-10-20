@@ -1,0 +1,14 @@
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.GeneratedMSBuildEditorConfig.editorconfig
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.AssemblyInfoInputs.cache
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.AssemblyInfo.cs
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.csproj.CoreCompileInputs.cache
+D:\DThu\OOP\EduHub\EduHub.Ch01\bin\Debug\net10.0\EduHub.Ch01.exe
+D:\DThu\OOP\EduHub\EduHub.Ch01\bin\Debug\net10.0\EduHub.Ch01.deps.json
+D:\DThu\OOP\EduHub\EduHub.Ch01\bin\Debug\net10.0\EduHub.Ch01.runtimeconfig.json
+D:\DThu\OOP\EduHub\EduHub.Ch01\bin\Debug\net10.0\EduHub.Ch01.dll
+D:\DThu\OOP\EduHub\EduHub.Ch01\bin\Debug\net10.0\EduHub.Ch01.pdb
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.dll
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\refint\EduHub.Ch01.dll
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.pdb
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\EduHub.Ch01.genruntimeconfig.cache
+D:\DThu\OOP\EduHub\EduHub.Ch01\obj\Debug\net10.0\ref\EduHub.Ch01.dll
